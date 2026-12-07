@@ -9,3 +9,12 @@ def hash_password(password: str) -> str:
 
 def verify_password(plain_password: str, hashed_password: str) -> bool:
     return password_hash.verify(plain_password, hashed_password)
+
+
+password = "mySecret123"
+
+hashed_password = hash_password(password)
+
+print("hashed_password", hashed_password)
+
+print("verify_password", verify_password(password, hashed_password))
